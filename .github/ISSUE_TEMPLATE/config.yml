@@ -1,1 +1,5 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
+contact_links:
+  - name: Project archived
+    url: https://github.com/summon-claude/summon-claude#readme
+    about: This project is archived and no longer accepts issues. See the README for more information.
