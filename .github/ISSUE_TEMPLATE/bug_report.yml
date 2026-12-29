@@ -1,51 +1,9 @@
 name: Bug Report
-description: Report a bug or unexpected behavior
-labels: ["bug"]
+description: This project is archived and no longer takes bug reports
 body:
-  - type: textarea
-    id: description
+  - type: markdown
     attributes:
-      label: Description
-      description: A clear and concise description of the bug.
-    validations:
-      required: true
+      value: |
+        **This project is archived and no longer maintained.** It stays available as it is, but it won't get new features, fixes or security updates.
 
-  - type: textarea
-    id: steps
-    attributes:
-      label: Steps to Reproduce
-      description: Steps to reproduce the behavior.
-      placeholder: |
-        1. Go to '...'
-        2. Run '...'
-        3. See error
-    validations:
-      required: true
-
-  - type: textarea
-    id: expected
-    attributes:
-      label: Expected Behavior
-      description: What you expected to happen.
-    validations:
-      required: true
-
-  - type: textarea
-    id: actual
-    attributes:
-      label: Actual Behavior
-      description: What actually happened.
-    validations:
-      required: true
-
-  - type: textarea
-    id: environment
-    attributes:
-      label: Environment
-      description: Relevant environment information.
-      placeholder: |
-        - OS: [e.g. macOS 14, Ubuntu 22.04]
-        - Version: [e.g. 1.2.3]
-        - Other relevant details
-    validations:
-      required: false
+        Bug reports are no longer accepted. See the [summon-claude README](https://github.com/summon-claude/summon-claude#readme) for more information.
