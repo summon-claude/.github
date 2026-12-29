@@ -1,12 +1,3 @@
-## Summary
+**This project is archived.** It stays available as it is, but it won't get new features, fixes or security updates.
 
-<!-- What changed and why -->
-
-## Checklist
-
-- [ ] Tests added or updated
-- [ ] Documentation updated (if applicable)
-
-## Related Issues
-
-<!-- Closes #, Fixes # -->
+Pull requests are no longer accepted. See the [summon-claude README](https://github.com/summon-claude/summon-claude#readme) for more information.
