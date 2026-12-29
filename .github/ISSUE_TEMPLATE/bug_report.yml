@@ -1,9 +1,0 @@
-name: Bug Report
-description: This project is archived and no longer takes bug reports
-body:
-  - type: markdown
-    attributes:
-      value: |
-        **This project is archived and no longer maintained.** It stays available as it is, but it won't get new features, fixes or security updates.
-
-        Bug reports are no longer accepted. See the [summon-claude README](https://github.com/summon-claude/summon-claude#readme) for more information.
